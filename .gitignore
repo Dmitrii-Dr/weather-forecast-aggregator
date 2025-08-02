@@ -1,0 +1,17 @@
+# Maven target folders
+/target/
+/weather-forecast-aggregator-model/target/
+
+# VSCode settings
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
